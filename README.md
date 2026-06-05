@@ -44,5 +44,4 @@ pip install -r requirements.txt
 python app.py
 
 ## Screenshots
-<img width="473" height="597" alt="image" src="https://github.com/user-attachments/assets/a7b2e816-e166-4f66-8bdb-3668d408ebc8" />
 
